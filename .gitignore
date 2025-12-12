@@ -1,0 +1,34 @@
+
+---
+
+# ✅ **.gitignore for RAG Project**
+
+Create a `.gitignore` file in the same folder and paste this:
+
+```gitignore
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Vectorstores (often large binary files)
+vectorstore/
+*.faiss
+*.bin
+*.pkl
+*.idx
+
+# Ignore document originals if needed (optional)
+# documents/*.pdf
+# documents/*.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VSCode files
+.vscode/
